@@ -1,0 +1,1 @@
+Upgrade a user's badge to a rarer tier at every 7-day daily check-in streak, so the badge on their profile visibly improves each week and the next tier is always exactly seven check-ins away.
